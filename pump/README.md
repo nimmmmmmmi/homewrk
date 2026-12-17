@@ -70,5 +70,5 @@ Precision показывает долю верных ответов среди �
 
 - [Индивидуальный проект курса, тема 3](https://github.com/IImbryk/ml_2026/blob/main/Индивидуальный_проект.md).
 - N. Helwig, E. Pignanelli, A. Schütze (2015). [Condition Monitoring of Hydraulic Systems](https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems), UCI, CC BY 4.0. Из исходных сигналов рассчитаны признаки и графики.
-- Python, NumPy, SciPy, scikit-learn и Matplotlib. Версии указаны в requirements.txt. Для подготовки кода, отчёта и презентации использован OpenAI Codex.
+- Python, NumPy, SciPy, scikit-learn и Matplotlib. Версии указаны в requirements.txt.
 
